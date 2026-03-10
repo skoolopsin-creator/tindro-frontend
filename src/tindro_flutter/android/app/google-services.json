@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "927631353533",
+    "project_id": "tindro-fa769",
+    "storage_bucket": "tindro-fa769.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:927631353533:android:d9c60bcb8fa0799589b9d4",
+        "android_client_info": {
+          "package_name": "com.cyberbuds.tindro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBKQR8QMV0KNZ4Hp6o7tQ6pUMDFtdtAhA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:927631353533:android:aa2c7533a414753089b9d4",
+        "android_client_info": {
+          "package_name": "com.example.tindro_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBKQR8QMV0KNZ4Hp6o7tQ6pUMDFtdtAhA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
